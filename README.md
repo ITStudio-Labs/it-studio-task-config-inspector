@@ -2,6 +2,10 @@
 
 Check VS Code tasks and launch JSONC files for missing input references, duplicated labels, unknown task dependencies, and invalid pre-launch task links.
 
+[![More free tools](https://img.shields.io/badge/More%20free%20tools-itstudiosoft.com-2678dd?style=for-the-badge)](https://itstudiosoft.com)
+
+Made by **IT Studio Soft**. Want ready-to-use apps for your business? See our programs at [itstudiosoft.com](https://itstudiosoft.com).
+
 ![Screenshot](docs/screenshot.png)
 
 ## Run
